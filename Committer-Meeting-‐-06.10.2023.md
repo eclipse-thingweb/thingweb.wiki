@@ -16,6 +16,7 @@
     - Sponsoring: Check last week for instructions/tips.
 - EclipseCon: We have 30 minutes now. See the talk agenda below
 - Showing wot-py in its new location: https://gitlab.eclipse.org/eclipse-research-labs/nephele-project/vo-wot
+- Discussing test-things: https://github.com/eclipse-thingweb/test-things/pull/1
 
 ## EclipseCon 2023 Talk
 
