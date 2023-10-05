@@ -1,0 +1,41 @@
+## Attendees
+
+- Ege Korkan
+
+
+## Agenda
+
+- Project Lead Election: Daniel and Matthias are still leads?
+- New repos:
+  - TDD from Siemens: Python and Triplestore-based, SPARQL support.: ** We need a real name.**
+  - dart_wot: https://github.com/namib-project/dart_wot: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3767
+    - Falko Galperin might be interested in becoming a committer. We need to talk further about his involvement in the project.
+      - Any news?
+  - Zion from VAIMEE: TS-based, Postgres-based, JSON Path
+    - Naming: maybe "zion-directory"?
+    - Sponsoring: Check last week for instructions/tips.
+- EclipseCon: We have 30 minutes now. See the talk agenda below
+- Showing wot-py in its new location: https://gitlab.eclipse.org/eclipse-research-labs/nephele-project/vo-wot
+
+## EclipseCon 2023 Talk
+
+- Our slot: https://www.eclipsecon.org/2023/eclipse-iot-edge-and-digital-twins
+- The event is only virtual. Ege and Sebastian are going to be there on Monday evening as well.
+
+### Tentative Agenda
+
+* WoT Introduction
+* Highlights:
+  * node-wot getting more stable, more users. Talking about commercial users? Need to ask permission.
+  * Project scope getting wider, more repositories/solutions. Also, mention the upcoming TDD, dart_wot.
+  * Lead elections, regular meetings, more organization
+  * Linking to AAS: TD <-> AAS AID
+  * Web of Things rechartering and pointers on how to join the work on the standardization side
+* Other projects
+  * EdiTDor: Explain what it is used for, relationship to playground
+
+### Schedule
+
+- node-wot readme needs restructuring, see https://github.com/eclipse-thingweb/.github/wiki/Committer-Meeting-%E2%80%90-22.09.2023#eclipse-con
+- Thingweb Website, simple update by 13th 
+
