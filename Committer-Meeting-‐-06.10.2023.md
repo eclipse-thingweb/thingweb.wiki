@@ -4,6 +4,7 @@
 - Cristiano Aguzzi
 - Matthias Kovatsch
 - Jan Romann
+- Pedram Hadjian
 
 ## Agenda
 
