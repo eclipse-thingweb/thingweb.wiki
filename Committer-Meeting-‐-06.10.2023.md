@@ -31,13 +31,19 @@
 
 - Our slot: https://www.eclipsecon.org/2023/eclipse-iot-edge-and-digital-twins
 - The event is only virtual. Ege and Sebastian are going to be there on Monday evening as well.
+- For the future, we can have this as a template.
+- Slides: https://docs.google.com/presentation/d/16M0NJyyf4n1B4kYFioR9z4Ao9IuFU4cdLOKKC_jNmhI/edit?usp=sharing (anyone can comment)
+- Logos
+  - Cris: We should have logos of individual repos, i.e. logo for node-wot, playground.
+  - Matthias: It would be nice to keep the overall logo of thingweb but change it a bit for each repo. See https://eclipse.dev/californium/
 
 ### Tentative Agenda
 
 * WoT Introduction
 * Highlights:
   * node-wot getting more stable, more users. Talking about commercial users? Need to ask permission.
-  * Project scope getting wider, more repositories/solutions. Also, mention the upcoming TDD, dart_wot.
+  * Project scope getting closer to the original goal, more repositories/solutions. Also, mention the upcoming TDD, dart_wot.
+    * This was the original goal: Providing Web of Things implementations.
   * Lead elections, regular meetings, more organization
   * Linking to AAS: TD <-> AAS AID
   * Web of Things rechartering and pointers on how to join the work on the standardization side
@@ -49,4 +55,10 @@
 
 - node-wot readme needs restructuring, see https://github.com/eclipse-thingweb/.github/wiki/Committer-Meeting-%E2%80%90-22.09.2023#eclipse-con
 - Thingweb Website, simple update by 13th 
+
+
+## Action Items
+
+- Create td-tools repo
+- Put Thingweb logo to all repos
 
