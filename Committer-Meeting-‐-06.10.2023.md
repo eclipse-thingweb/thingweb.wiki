@@ -43,6 +43,7 @@
   * Web of Things rechartering and pointers on how to join the work on the standardization side
 * Other projects
   * EdiTDor: Explain what it is used for, relationship to playground
+  * Ditto
 
 ### Schedule
 
