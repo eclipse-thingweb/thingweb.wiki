@@ -11,8 +11,7 @@
 - New repos:
   - TDD from Siemens: Python and Triplestore-based, SPARQL support.: ** We need a real name.**
   - dart_wot: https://github.com/namib-project/dart_wot: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3767
-    - Falko Galperin might be interested in becoming a committer. We need to talk further about his involvement in the project.
-      - Any news?
+    - Falko Galperin is still interested but not at the committer level for now.
   - Zion from VAIMEE: TS-based, Postgres-based, JSON Path
     - Naming: maybe "zion-directory"?
     - Sponsoring: Check last week for instructions/tips.
