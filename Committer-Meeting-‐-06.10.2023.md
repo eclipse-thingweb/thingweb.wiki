@@ -30,7 +30,7 @@
 ## EclipseCon 2023 Talk
 
 - Our slot: https://www.eclipsecon.org/2023/eclipse-iot-edge-and-digital-twins
-- The event is only virtual. Ege and Sebastian are going to be there on Monday evening as well.
+- The event is only in-person. Ege and Sebastian are going to be there on Monday evening as well.
 - For the future, we can have this as a template.
 - Slides: https://docs.google.com/presentation/d/16M0NJyyf4n1B4kYFioR9z4Ao9IuFU4cdLOKKC_jNmhI/edit?usp=sharing (anyone can comment)
 - Logos
