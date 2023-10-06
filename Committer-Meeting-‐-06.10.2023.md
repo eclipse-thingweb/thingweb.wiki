@@ -1,7 +1,9 @@
 ## Attendees
 
 - Ege Korkan
-
+- Cristiano Aguzzi
+- Matthias Kovatsch
+- Jan Romann
 
 ## Agenda
 
