@@ -14,8 +14,15 @@
     - Falko Galperin is still interested but not at the committer level for now.
   - Zion from VAIMEE: TS-based, Postgres-based, JSON Path
     - Naming: maybe "zion-directory"?
-    - Sponsoring: Check last week for instructions/tips.
+    - Sponsoring: Check [29.09.2023](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-29.09.2023#agenda) Meeting for instructions/tips.
   - td-tools
+    - See: https://github.com/eclipse-thingweb/node-wot/issues/1033
+    - Cris: It would be better to have different packages. We can start by moving and then split them to different packages.
+    - Ege: I think also too. We have to name the packages.
+    - Matthias: I would expect something like the node-wot, one repo but multiple module packages.
+    - Cris: We can use `@thingweb/node-wot/core`. 
+    - Matthias: It would create too much work for us and users too. We can go for `@td-tools`
+    - Jan: We can regroup for 1.0 release.
 - EclipseCon: We have 30 minutes now. See the talk agenda below
 - Showing wot-py in its new location: https://gitlab.eclipse.org/eclipse-research-labs/nephele-project/vo-wot
 - Discussing test-things: https://github.com/eclipse-thingweb/test-things/pull/1
