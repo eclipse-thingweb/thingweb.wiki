@@ -23,6 +23,10 @@
   - Opinions from the last meeting:
     - Cris: We should have logos of individual repos, i.e. logo for node-wot, playground.
     - Matthias: It would be nice to keep the overall logo of Thingweb but change it a bit for each repo. See https://eclipse.dev/californium/
+  - We can also add the project name as a text under "logo-thingweb"
+- Readme alignment in general
+  - Header can be "Eclipse Thingweb - component name"
+  - How to align all the readmes? Will be the next meeting discussion
 - td-tools
   - See: https://github.com/eclipse-thingweb/node-wot/issues/1033
   - Last week's opinions
