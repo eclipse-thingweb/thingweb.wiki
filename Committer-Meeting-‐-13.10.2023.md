@@ -11,10 +11,11 @@
 - Project Lead Election: Daniel and Matthias are still leads?
 - EclipseCon: Reviewing slides
 - Short Update on New repos:
-  - TDD from Siemens: Python and Triplestore-based, SPARQL support.: ** We need a real name.**
+  - TDD from Siemens: Python and Triplestore-based, SPARQL support.: domum-directory (still under discussion)
   - dart_wot: Approved at https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3767
   - Zion from VAIMEE: TS-based, Postgres-based, JSON Path
     - Naming: maybe "zion-directory"?
+    - Still under discussion
     - Sponsoring: Check [29.09.2023](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-29.09.2023#agenda) Meeting for instructions/tips.
 - Website Update: https://github.com/eclipse-thingweb/website/pull/53
 - Logo Discussion
