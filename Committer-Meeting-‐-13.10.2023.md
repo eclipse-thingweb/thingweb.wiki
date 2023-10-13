@@ -38,7 +38,7 @@
 - The event is only in person. Ege, Christian and Sebastian are going to be there on Monday evening as well.
 - For the future, we can have this as a template.
 - Slides: https://docs.google.com/presentation/d/16M0NJyyf4n1B4kYFioR9z4Ao9IuFU4cdLOKKC_jNmhI/edit?usp=sharing (anyone can edit today!)
-
+- node-wot release
 
 ## Action Items
 
