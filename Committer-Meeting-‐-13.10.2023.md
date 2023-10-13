@@ -1,7 +1,9 @@
 ## Attendees
 
 - Ege Korkan
-- 
+- Daniel Peintner
+- Christian Glomb
+- Jan Romann
 
 ## Agenda and Minutes
 
