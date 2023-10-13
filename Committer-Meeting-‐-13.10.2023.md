@@ -4,6 +4,7 @@
 - Daniel Peintner
 - Christian Glomb
 - Jan Romann
+- Cristiano Aguzzi
 
 ## Agenda and Minutes
 
@@ -42,7 +43,7 @@
 
 ## Action Items
 
-- None
+- Daniel creating an issue at Eclipse Gitlab to be dropped down from leads
 
 ## Decisions and Resolutions
 
