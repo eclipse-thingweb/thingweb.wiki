@@ -19,6 +19,7 @@
 - Readme alignment in general
   - Header can be "Eclipse Thingweb - component name"
   - How to align all the readmes? Will be the next meeting discussion
+- Hosting Playground at Netlify? -> moving plugfest landing page to /plugfest kind of location?
 - td-tools
   - See: https://github.com/eclipse-thingweb/node-wot/issues/1033
   - Last week's opinions
