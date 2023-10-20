@@ -1,7 +1,9 @@
 ## Attendees
 
 - Ege Korkan
-- 
+- Matthias Kovatsch
+- Jan Romann
+- Daniel Peintner
 
 ## Agenda and Minutes
 
