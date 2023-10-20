@@ -4,6 +4,8 @@
 - Matthias Kovatsch
 - Jan Romann
 - Daniel Peintner
+- Cristiano Aguzzi
+- Pedram Hadjian
 
 ## Agenda and Minutes
 
