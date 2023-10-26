@@ -13,6 +13,7 @@
 - Hosting Playground at Netlify: In progress at https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3852
 - Small Update on Analytics: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3873
 - Website Update PR: https://github.com/eclipse-thingweb/website/pull/60
+- Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/
 - Logo Live Test with Cris and Inkscape
 - td-tools
   - Decision of last week: TD Tools will accept any tool that outputs or takes a TD/TM. All tools need to offer at least a basic CLI experience. First only Node.js but we will accept others later on.
