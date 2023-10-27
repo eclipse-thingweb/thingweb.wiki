@@ -1,7 +1,9 @@
 ## Attendees
 
 - Ege Korkan
-- 
+- Daniel Peintner
+- Cristiano Aguzzi
+- Matthias Kovatsch
 
 ## Agenda and Minutes
 
