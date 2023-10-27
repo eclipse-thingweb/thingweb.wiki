@@ -30,7 +30,7 @@
 
 ## Action Items
 
-- None
+- Create an issue to get a notification for Gitlab issues as a team. Maybe having a fake `@thingweb` whose email is the dev mailing list
 
 ## Decisions and Resolutions
 
