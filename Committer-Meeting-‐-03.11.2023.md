@@ -22,6 +22,9 @@
   - Deep-dive into internals on how TDs and protocols are handled
   - A HW we have that can be interacted with to make it more interesting.
   - Decision: Backup is repurposing live coding of wot cg. Cris is working on something more complicated or more technical for Node.js devs
+- Logo: current one is good. 
+  - Daniel: we should have an SVG ready to do variations
+  
 - td-tools
   - Decision of last week: TD Tools will accept any tool that outputs or takes a TD/TM. All tools need to offer at least a basic CLI experience. First only Node.js but we will accept others later on.
   - More can be found in last weeks wiki page
