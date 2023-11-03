@@ -17,8 +17,6 @@
 - Hosting Playground at Netlify: In progress at https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3852
 - Small Update on Analytics: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3873
   - Also relevant for thingweb.io website
-- Website Update PR: https://github.com/eclipse-thingweb/website/pull/60
-  - Can we add a button to give a star to Thingweb repositories
 - Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/ Possible Topics:
   - CLI of node-wot -> Nest.js for IoT
   - Deep-dive into internals on how TDs and protocols are handled
