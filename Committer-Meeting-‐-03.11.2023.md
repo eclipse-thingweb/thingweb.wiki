@@ -1,7 +1,5 @@
 ## Attendees
-<!--
 - Daniel Peintner
--->
 - Cristiano Aguzzi
 - Matthias Kovatsch
 - Jan Romann
