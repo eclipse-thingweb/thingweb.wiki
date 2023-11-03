@@ -32,6 +32,11 @@
 - Readme alignment in general
   - Header can be "Eclipse Thingweb - component name"
   - How to align all the readmes? Will be the next meeting discussion
+- Online things
+  - How do we want to manage them? 
+  - Ideas: We put everything in docker containers. Portainer (?) 
+  - Next time: we should get a resolution. Also which constraints do we have? We could start small with only docker and if it blows up go for Portainer. 
+  - Dependencies: Test things
 
 ## Action Items
 
@@ -39,5 +44,5 @@
 
 ## Decisions and Resolutions
 
-- None
+- [Structure for td-tools](https://github.com/eclipse-thingweb/td-tools/issues/3)
 
