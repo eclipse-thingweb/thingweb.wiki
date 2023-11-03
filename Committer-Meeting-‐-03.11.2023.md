@@ -37,7 +37,7 @@
 
 ## Action Items
 
-- None
+- Cris will create some logo variations with name of the project. 
 
 ## Decisions and Resolutions
 
