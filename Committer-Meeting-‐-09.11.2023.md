@@ -34,6 +34,8 @@
 - Online things
   - Last time we decided to go for docker containers and later install portainer, and Ege agrees. Green light?
   - Dependencies: Test things
+- Reschedule meeting
+  - Lorenzo has a permanent conflict now
 
 ## Action Items
 
