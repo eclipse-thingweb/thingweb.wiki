@@ -9,10 +9,11 @@
 ## Agenda and Minutes
 - News
    - VAIMEE at Websummit: We will try to understand industry interest around WoT.
+   - New Playground is available at playground.thingweb.io . Old URL will be kept but not going to be synced. Redirection?
 - Short Update on New Components:
    - domus-directory: Python and Triplestore-based, SPARQL support. Namedomus-directory (name still under discussion). 
-   - dart_wot: Joined https://github.com/eclipse-thingweb/dart_wot
-- Short Update on Related Components: wot-py and vo-wot 
+- Short Update on Related Components: wot-py and vo-wot
+- "Related Gitlab issues" issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3920
 - Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/ Possible Topics:
   - Topic: Repurposing live coding of wot cg.
 - (Postponed to next week) Logo: The current one is good.
