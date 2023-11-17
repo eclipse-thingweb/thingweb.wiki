@@ -28,6 +28,7 @@
   - Looking at the initial state, explaining the goal
   - Reviewing Modbus Thing
   - Last time we decided to go for docker containers and later install portainer, and Ege agrees. Green light?
+  - How about hosting other services (small APIs) in the same server? E.g. aid conversion and validation as a REST API.
 - Readme alignment in general
   - How to align all the readmes? Will be the next meeting discussion
 - (Postponed to next week) Reschedule meeting
