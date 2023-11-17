@@ -1,10 +1,10 @@
 ## Attendees
-<!--
+
 - Daniel Peintner
-- Cristiano Aguzzi
+- Ege Korkan
 - Matthias Kovatsch
 - Jan Romann
--->
+
 
 ## Agenda and Minutes
 - News
