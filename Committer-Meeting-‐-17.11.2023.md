@@ -41,7 +41,7 @@
 - http://plugfest.thingweb.io/ should be redirected to https://www.thingweb.io/services
   - Move static UIs to github webpage as well. http://plugfest.thingweb.io/webui/ , http://plugfest.thingweb.io/examples/smart-coffee-machine.html , http://plugfest.thingweb.io/examples/counter.html (code is at https://github.com/eclipse-thingweb/node-wot/tree/master/examples/browser)
 - Ege to ask the Eclipse Team (Frederic Desbiens) whether there is a weaker recommendation to use EPL. Also, can we change our license and whether all repositories under Thingweb should be aligned or not.
-
+- Next meetings, dedicate time to indicate the review need of important PRs and also synchronous discussion of them, like the objects PR.
 
 ## Decisions and Resolutions
 
