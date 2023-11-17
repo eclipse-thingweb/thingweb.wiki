@@ -32,6 +32,7 @@
   - How to align all the readmes? Will be the next meeting discussion
 - (Postponed to next week) Reschedule meeting
   - Lorenzo has a permanent conflict now
+  - Others find the slot ok. Monday not good for Daniel. A bit later would be better for Jan.
 
 ## Action Items
 
