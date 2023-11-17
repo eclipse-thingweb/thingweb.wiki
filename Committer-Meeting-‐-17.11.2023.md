@@ -36,7 +36,10 @@
 
 ## Action Items
 
-- TODO
+- Old playground at http://plugfest.thingweb.io/playground should get a warning that it is moved and updated. 3 month deadline to move (page will be killed). Also see: https://github.com/eclipse-thingweb/playground/issues/532
+- http://plugfest.thingweb.io/ should be redirected to https://www.thingweb.io/services
+  - Move static UIs to github webpage as well. http://plugfest.thingweb.io/webui/ , http://plugfest.thingweb.io/examples/smart-coffee-machine.html , http://plugfest.thingweb.io/examples/counter.html (code is at https://github.com/eclipse-thingweb/node-wot/tree/master/examples/browser)
+
 
 ## Decisions and Resolutions
 
