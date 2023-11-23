@@ -10,7 +10,8 @@
    - ?domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion). 
    - Ege sent email to Frederic regarding licenses
    - http://plugfest.thingweb.io/playground-new is now redirecting to playground.thingweb.io
-   - Services redirect is not working
+   - http://plugfest.thingweb.io is now redirecting to https://www.thingweb.io/services
+   - Show config file. Preference on where to add the redirects in the file? Should we version this file? If yes, where?
 - "Related Gitlab issues" issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3920
 - Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/ Possible Topics:
   - Topic: Repurposing live coding of wot cg
