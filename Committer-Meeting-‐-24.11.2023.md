@@ -15,6 +15,7 @@
 - "Related Gitlab issues" issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3920
 - Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/ Possible Topics:
   - Topic: Repurposing live coding of wot cg
+  - Did a quick submission: show abstract
 - Reschedule meeting?
   - Lorenzo has a permanent conflict now
   - Others find the slot ok. Monday not good for Daniel. A bit later would be better for Jan.
