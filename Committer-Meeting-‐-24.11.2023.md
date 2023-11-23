@@ -9,6 +9,8 @@
 - Short Update:
    - ?domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion). 
    - Ege sent email to Frederic regarding licenses
+   - http://plugfest.thingweb.io/playground-new is now redirecting to playground.thingweb.io
+   - Services redirect is not working
 - "Related Gitlab issues" issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3920
 - Invitation to speak at Node.js Global Summit: https://events.geekle.us/nodejs24/ Possible Topics:
   - Topic: Repurposing live coding of wot cg
