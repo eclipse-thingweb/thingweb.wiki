@@ -1,8 +1,9 @@
 ## Attendees
 
-- Ege Korkan
+* Ege Korkan
 * Daniel Peintner
 * Jan Romann
+* Cristiano Aguzzi
 
 
 ## Agenda and Minutes
