@@ -9,6 +9,7 @@
 ## Agenda and Minutes
 - Updates
    - VAIMEE at Web Summit: Any news for Thingweb/WoT?
+     - Vodafone apparently built something with WoT. Cristiano to follow up
 - Short Update:
    - ?domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion). 
    - Ege sent email to Frederic regarding licenses
