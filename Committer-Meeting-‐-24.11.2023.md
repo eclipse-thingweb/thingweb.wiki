@@ -23,6 +23,7 @@
 - Reschedule meeting?
   - Lorenzo has a permanent conflict now
   - Others find the slot ok. Monday not good for Daniel. A bit later would be better for Jan.
+  - How about at 11 CET? Cristiano will double-check with Lorenzo. Ege will ask Matthias, Christian, Sebastian.
 - Important PRs or Discussions in Thingweb Components
   - Object Stream: https://github.com/eclipse-thingweb/node-wot/pull/1125
   - Verified Publisher: https://github.com/eclipse-thingweb/dart_wot/issues/66
@@ -39,7 +40,7 @@
 
 ## Action Items
 
-- TODO
+- Ege to find if google analytics' google account can be used for a verified publisher account at pub.dev
 
 ## Decisions and Resolutions
 
