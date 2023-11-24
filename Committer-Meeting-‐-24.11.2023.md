@@ -19,6 +19,7 @@
 - Reschedule meeting?
   - Lorenzo has a permanent conflict now
   - Others find the slot ok. Monday not good for Daniel. A bit later would be better for Jan.
+- Important PRs or Discussions in Thingweb Components
 - Logo: Cris to show variations
 - td-tools: https://github.com/eclipse-thingweb/td-tools/issues/3
 - Discussing test-things
