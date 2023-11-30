@@ -10,7 +10,10 @@
    - Ege talked with Frederic regarding licenses: No need for a certain license. Mixed license within one project is fine. Changing license is fine if you get written confirmation from everyone who has ever contributed.
 - "Related Gitlab issues" issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3920
 - Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
-- Reschedule meeting: 11 CET? 11 CET is fine for Lorenzo. Ege forgot to ask Matthias, Christian, Sebastian.
+- Reschedule meeting: 11 CET? 
+  - 11 CET is fine for Lorenzo. 
+  - Ege forgot to ask Matthias, Christian, Sebastian. 
+  - Biweekly? 
 - Important PRs or Discussions in Thingweb Components
   - Object Stream: https://github.com/eclipse-thingweb/node-wot/pull/1125
   - Verified Publisher: https://github.com/eclipse-thingweb/dart_wot/issues/66
