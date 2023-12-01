@@ -1,7 +1,9 @@
 ## Attendees
 
-* Ege Korkan
-* TBD
+* Ege
+* Cristiano
+* Jan
+* Daniel
 
 
 ## Agenda and Minutes
