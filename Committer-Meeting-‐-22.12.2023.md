@@ -15,7 +15,7 @@
        - More technical discussions. 
 - New npm org: Who has stolen thingweb ? npm cli finds no owner. I can create a name dispute at https://support.github.com/contact/npm-name-disputes
   > Resolution: New npm organization called `thingweb` looking like `https://www.npmjs.com/org/node-wot`. Package names will be `@thingweb/MY_TOOL`
-  - We also need to create a new user who owns the org? Otherwise project leads own the org?
+  - Should we grab all names in possible platforms? Might get messy soon?
 - Google Account issue (no updates): https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Should we just create a new email address and account? Project leads can share the email address password.
 - Discussing test-things
