@@ -13,8 +13,7 @@
      - 12.01 with new timing at 11am CET.
        - Biweekly? -> Let's reevaluate when we have more technical discussions.
        - More technical discussions. 
-- New npm org: Who has stolen thingweb ? npm cli finds no owner. I can create a name dispute at https://support.github.com/contact/npm-name-disputes
-  > Resolution: New npm organization called `thingweb` looking like `https://www.npmjs.com/org/node-wot`. Package names will be `@thingweb/MY_TOOL`
+- New npm org: thingweb is retrieved from Matthias. There is quite a bit of configuration possiblility. Ege to show screen.
   - Should we grab all names in possible platforms? Might get messy soon?
 - Google Account issue (no updates): https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Should we just create a new email address and account? Project leads can share the email address password.
