@@ -8,7 +8,6 @@
 - Short Updates:
    - domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion).
      - Christian will start internal clearing in January.
-   - IoT WG Update: ThreadX, Sparkplug, Other groups
    - Next meetings
      - 29.12 and 5.01 cancelled
      - 12.01 with new timing at 11am CET.
