@@ -14,11 +14,11 @@
      - 12.01 with new timing at 11am CET.
        - Biweekly? -> Let's reevaluate when we have more technical discussions.
        - More technical discussions. 
-   - New npm org: Who has stolen thingweb ? I can create a name dispute at https://support.github.com/contact/npm-name-disputes
+- New npm org: Who has stolen thingweb ? I can create a name dispute at https://support.github.com/contact/npm-name-disputes
+  > Resolution: New npm organization called `thingweb` looking like `https://www.npmjs.com/org/node-wot`. Package names will be `@thingweb/MY_TOOL`
+  - We also need to create a new user who owns the org? Otherwise project leads own the org?
 - Google Account issue (no updates): https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Should we just create a new email address and account? Project leads can share the email address password.
-- Checking npm organization structure to have one place to publish all thingweb components/packages.
-  - https://docs.npmjs.com/about-scopes
 - Discussing test-things
   - Positive feedback on this from others in EclipseCon (not necessarily the repo, the general concept)
   - Looking at the initial state, explaining the goal
@@ -40,4 +40,4 @@
 
 - Logo: We will have a placeholder for individual components. See example below:
 ![MicrosoftTeams-image](https://github.com/eclipse-thingweb/thingweb/assets/20195407/3584527b-ffb8-4b53-9e85-9d3a025af6ad)
-- New npm organization called `thingweb` looking like `https://www.npmjs.com/org/node-wot`. Package names will be `@thingweb/MY_TOOL`
+
