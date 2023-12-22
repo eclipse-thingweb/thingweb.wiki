@@ -47,4 +47,7 @@
 - Logo: We will have a placeholder for individual components. See example below:
 ![MicrosoftTeams-image](https://github.com/eclipse-thingweb/thingweb/assets/20195407/3584527b-ffb8-4b53-9e85-9d3a025af6ad)
 - Get Thingweb at pud.dev, pip, maven, cargo, nuget
+  - cargo: when someone publishes a package, they can add `github:org:team` (e.g. `github:rust-lang:owners`) to that crate. No need to hunt thingweb, just agreeing on the naming scheme at that point would be needed.
+  - pypi: request sent.
+  - nuget: https://www.nuget.org/profiles/thingweb
 - Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
