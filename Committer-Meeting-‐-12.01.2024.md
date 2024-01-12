@@ -3,7 +3,8 @@
 * Ege
 * Christian
 * Matthias
-
+* Jan
+* Cristiano
 
 
 ## Agenda and Minutes
