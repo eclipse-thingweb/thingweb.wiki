@@ -35,8 +35,9 @@
 
 ## Action Items
 
-- Jan to check whether pub.dev accepts dual-license setup. 
-- Cristiano to update readmes with links. The logo files go to this repository.
+- Jan to check whether pub.dev accepts dual-license setup.
+  - It is possible (no AND or OR relationship but at least possible)
+- Cristiano to update readmes with links of the logo. The logo files go to this repository.
 - Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
 
 ## Decisions and Resolutions
