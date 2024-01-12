@@ -23,6 +23,7 @@
     - Ege to test in home setup with opening ports as well
     - Vaimee uses it for their setups
     - Can work with Modbus with TLS (Vaimee explored it)
+    - Portainer can also use multiple compose files (more logical grouping)
   - Asking for a blank slate for the server once docker compose is set?
     - At the same time, removing playground
   - node-wot Things: counter etc. should stay there since they are used for starters
