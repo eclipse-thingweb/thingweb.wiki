@@ -20,7 +20,11 @@
   - Should we just create a new email address and account? Project leads can share the email address password.
 - Discussing test-things
   - Traefik proxy PR: https://github.com/eclipse-thingweb/test-things/pull/18
+    - Ege to test in home setup with opening ports as well
+    - Vaimee uses it for their setups
+    - Can work with Modbus with TLS (Vaimee explored it)
   - Asking for a blank slate for the server once docker compose is set?
+    - At the same time, removing playground
   - node-wot Things: counter etc. should stay there since they are used for starters
     - One option:Push node-wot examples docker images to dockerhub with each release. This means maintaining Dockerfiles in node-wot. It makes it easier for newcomers to test.
     - We should review the examples pipeline. Keep the simple examples in node-wot but move the "complex" ones to test-things. This means differentiating tutorial things and protocol testing things in test-things.
@@ -36,4 +40,4 @@
 
 ## Decisions and Resolutions
 
-- 
+- Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
