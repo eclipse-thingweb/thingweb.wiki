@@ -26,15 +26,14 @@
     - We should review the examples pipeline. Keep the simple examples in node-wot but move the "complex" ones to test-things. This means differentiating tutorial things and protocol testing things in test-things.
 - td-tools: Moving tools there after new releases in respective repos? (naming agreed already: https://github.com/eclipse-thingweb/td-tools/issues/3)
 - Important PRs or Discussions in Thingweb Components
-  - Anything to add?
+  - Discoverer Consumer Architecture in node-wot
 
 ## Action Items
 
 - Jan to check whether pub.dev accepts dual-license setup. 
 - Cristiano to update readmes with links. The logo files go to this repository.
+- Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
 
 ## Decisions and Resolutions
 
-- (last week) Logo: We will have a placeholder for individual components. See example below:
-![MicrosoftTeams-image](https://github.com/eclipse-thingweb/thingweb/assets/20195407/3584527b-ffb8-4b53-9e85-9d3a025af6ad)
-- (last week) Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
+- 
