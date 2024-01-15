@@ -5,6 +5,7 @@
 * Matthias
 * Jan
 * Cristiano
+* Daniel
 
 
 ## Agenda and Minutes
