@@ -10,6 +10,7 @@
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
 - Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Not clear how to use the account
+- Logo usage, is everything clear? Title or not discussion.
 - Important PRs or Discussions in Thingweb Components
   - Discoverer Consumer Architecture in node-wot
   - (coming from test things discussion) We should review the examples pipeline. 
