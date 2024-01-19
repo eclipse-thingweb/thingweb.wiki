@@ -14,6 +14,7 @@
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
 - Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Not clear how to use the account
+  - If no access -> we can ask for forwarding and to be added to each service as admin/write access.
 - Logo usage, is everything clear? Title or not discussion.
 - Important PRs or Discussions in Thingweb Components
   - Discoverer Consumer Architecture in node-wot
