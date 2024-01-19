@@ -37,6 +37,7 @@
 - Moving relevant tools to td-tools from playground and node-wot
 - Ege to test traefik proxy
 - Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
+- Create a small page in wiki for the "documentation" section in this page
 
 ## Decisions and Resolutions
 
