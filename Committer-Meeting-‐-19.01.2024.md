@@ -16,6 +16,8 @@
   - Not clear how to use the account
   - If no access -> we can ask for forwarding and to be added to each service as admin/write access.
 - Logo usage, is everything clear? Title or not discussion.
+  - Usage clear. We need guidelines in general
+  - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
 - Important PRs or Discussions in Thingweb Components
   - Discoverer Consumer Architecture in node-wot
   - (coming from test things discussion) We should review the examples pipeline. 
