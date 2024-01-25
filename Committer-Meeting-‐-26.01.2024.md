@@ -1,10 +1,7 @@
 ## Attendees
 
 * Ege
-* Cristiano
-* Jan
-* Daniel
-* Lorenzo
+
 
 
 ## Agenda and Minutes
@@ -18,23 +15,11 @@
 - Logo usage, is everything clear? Title or not discussion.
   - Usage clear. We need guidelines in general
   - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
+- Documentation: https://github.com/eclipse-thingweb/thingweb/wiki/Organization-Documentation
 - Important PRs or Discussions in Thingweb Components
   - traefik proxy
   - Discoverer Consumer Architecture in node-wot
   - (coming from test things discussion) We should review the examples pipeline. 
-
-## Documentation
-
-- Orgs in pub.dev, npm, nuget, pypi
-  - cargo: when someone publishes a package, they can add `github:org:team` (e.g. `github:rust-lang:owners`) to that crate. No need to hunt thingweb, just agreeing on the naming scheme at that point would be needed.
-  - pypi: request sent.
-  - nuget: https://www.nuget.org/profiles/thingweb
-- test-things
-  - Traefik proxy
-    - Can work with Modbus with TLS (Vaimee explored it)
-  - Portainer can also use multiple compose files (more logical grouping)
-  - node-wot Things: counter etc. should stay there since they are used for starters
-    - One option:Push node-wot examples docker images to dockerhub with each release. This means maintaining Dockerfiles in node-wot. It makes it easier for newcomers to test.
 
 ## Action Items
 
