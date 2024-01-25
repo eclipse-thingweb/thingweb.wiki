@@ -1,0 +1,10 @@
+- Orgs in pub.dev, npm, nuget, pypi
+  - cargo: when someone publishes a package, they can add `github:org:team` (e.g. `github:rust-lang:owners`) to that crate. No need to hunt thingweb, just agreeing on the naming scheme at that point would be needed.
+  - pypi: request sent.
+  - nuget: https://www.nuget.org/profiles/thingweb
+- test-things
+  - Traefik proxy
+    - Can work with Modbus with TLS (Vaimee explored it)
+  - Portainer can also use multiple compose files (more logical grouping)
+  - node-wot Things: counter etc. should stay there since they are used for starters
+    - One option:Push node-wot examples docker images to dockerhub with each release. This means maintaining Dockerfiles in node-wot. It makes it easier for newcomers to test.
