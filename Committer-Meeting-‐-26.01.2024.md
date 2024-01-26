@@ -23,6 +23,7 @@
   - traefik proxy
   - Discoverer Consumer Architecture in node-wot
   - (coming from test things discussion) We should review the examples pipeline. 
+  - MQTT over WS
 
 ## Action Items
 
