@@ -1,0 +1,36 @@
+## Attendees
+
+* Ege
+* Matthias
+* Daniel
+* Cristiano
+* Jan
+
+
+## Agenda and Minutes
+- Short Updates:
+   - domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion).
+     - Christian will start internal clearing in January.
+   - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
+- Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
+  - Not clear how to use the account
+  - If no access -> we can ask for forwarding and to be added to each service as admin/write access.
+- Logo usage, is everything clear? Title or not discussion.
+  - Usage clear. We need guidelines in general
+  - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
+- Test Things debugging on vserver
+- Important PRs or Discussions in Thingweb Components
+  - Discoverer Consumer Architecture in node-wot
+  - (coming from test things discussion) We should review the examples pipeline. 
+  - MQTT over WS
+
+## Action Items
+
+- Understanding the logo usage guidelines from eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos)
+- Moving relevant tools to td-tools from playground and node-wot
+- Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
+- Create a small page in wiki for the "documentation" section in this page
+
+## Decisions and Resolutions
+
+- Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
