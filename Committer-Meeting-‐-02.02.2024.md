@@ -1,10 +1,6 @@
 ## Attendees
 
 * Ege
-* Matthias
-* Daniel
-* Cristiano
-* Jan
 
 
 ## Agenda and Minutes
