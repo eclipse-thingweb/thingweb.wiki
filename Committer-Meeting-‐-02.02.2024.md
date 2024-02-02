@@ -4,6 +4,7 @@
 * Cris
 * Lorenzo
 * Jan
+* Matthias
 
 
 ## Agenda and Minutes
