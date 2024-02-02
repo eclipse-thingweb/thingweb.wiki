@@ -20,7 +20,11 @@
 - Important PRs or Discussions in Thingweb Components
   - Discoverer Consumer Architecture in node-wot
   - (coming from test things discussion) We should review the examples pipeline. 
-  - MQTT over WS
+  - Better Eventing for Browser (longpolling doesn't scale to multiple connections)
+    - MQTT over WS
+    - SSE -> We will do one SSE connection per thing where event name is affordanceType/affordanceName and then the data underneath. We will also add the id but we are not sure how it can be used on the Consumer side. The last part is up for discussion.
+    - Plain WS
+
 
 ## Action Items
 
