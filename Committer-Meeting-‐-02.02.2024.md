@@ -8,8 +8,6 @@
 
 ## Agenda and Minutes
 - Short Updates:
-   - domus-directory: Python and Triplestore-based, SPARQL support (name still under discussion).
-     - Christian will start internal clearing in January.
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
 - Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Not clear how to use the account
