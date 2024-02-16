@@ -4,6 +4,7 @@
 * Daniel
 * Hideki
 * Cristiano
+* Lorenzo
 
 
 ## Agenda and Minutes
