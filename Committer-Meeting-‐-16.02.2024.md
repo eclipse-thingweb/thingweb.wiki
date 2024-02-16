@@ -10,13 +10,8 @@
 ## Agenda and Minutes
 - Short Updates:
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
-- Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
-  - Not clear how to use the account
-  - If no access -> we can ask for forwarding and to be added to each service as admin/write access.
-- Logo usage, is everything clear? Title or not discussion.
-  - Usage clear. We need guidelines in general
-  - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
 - Node-RED contribs from Hideki
+  - Has issue dependencies at node-wot: https://github.com/eclipse-thingweb/node-wot/issues/1241, https://github.com/eclipse-thingweb/node-wot/issues/1237 , https://github.com/eclipse-thingweb/node-wot/issues/1233
 - TD Tools
 - Important PRs or Discussions in Thingweb Components
   - (coming from test things discussion) We should review the examples pipeline. 
@@ -24,7 +19,12 @@
     - MQTT over WS
     - SSE -> We will do one SSE connection per thing where event name is affordanceType/affordanceName and then the data underneath. We will also add the id but we are not sure how it can be used on the Consumer side. The last part is up for discussion.
     - Plain WS
-
+- Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
+  - Not clear how to use the account
+  - If no access -> we can ask for forwarding and to be added to each service as admin/write access.
+- Logo usage, is everything clear? Title or not discussion.
+  - Usage clear. We need guidelines in general
+  - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
 
 ## Action Items
 
