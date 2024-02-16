@@ -10,6 +10,7 @@
 ## Agenda and Minutes
 - Short Updates:
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
+   - Node.js Conf: https://geekle.us/schedule/nodejs24 - Next week at 5pm (after TD call)
 - Node-RED contribs from Hideki
   - Has issue dependencies at node-wot: https://github.com/eclipse-thingweb/node-wot/issues/1241, https://github.com/eclipse-thingweb/node-wot/issues/1237 , https://github.com/eclipse-thingweb/node-wot/issues/1233
 - TD Tools
