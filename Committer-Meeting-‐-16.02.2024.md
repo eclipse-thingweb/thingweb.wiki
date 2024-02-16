@@ -3,6 +3,7 @@
 * Ege
 * Daniel
 * Hideki
+* Cristiano
 
 
 ## Agenda and Minutes
