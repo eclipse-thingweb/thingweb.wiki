@@ -34,10 +34,10 @@
 
 ## Action Items
 
+- Archive all repos at old thingweb, create a .github repo, put a profile readme and point to new thingweb
 - Understanding the logo usage guidelines from eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos)
 - Moving relevant tools to td-tools from playground and node-wot
 - Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
-- Create a small page in wiki for the "documentation" section in this page
 
 ## Decisions and Resolutions
 
