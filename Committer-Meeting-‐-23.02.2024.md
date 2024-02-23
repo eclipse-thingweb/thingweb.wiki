@@ -7,6 +7,8 @@
 - Short Updates:
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
    - Node.js Conf: https://geekle.us/schedule/nodejs24 - Reporting
+- node-wot:
+  - Branc Protection
 - Node-RED:
   - Double Checking everything
   - version
