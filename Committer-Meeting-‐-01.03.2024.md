@@ -12,6 +12,7 @@
   - Branch Protection: https://github.com/eclipse-thingweb/.eclipsefdn/issues/16 -> DONE
 - Node-RED:
   - publication
+  - Adding to node-red community: https://flows.nodered.org/add/node
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/pull/5 Merged
 - Important PRs or Discussions in Thingweb Components
