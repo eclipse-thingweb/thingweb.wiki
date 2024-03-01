@@ -1,7 +1,9 @@
 ## Attendees
 
 * Ege
-*
+* Daniel
+* Jan
+* Matthias
 
 ## Agenda and Minutes
 - Short Updates:
