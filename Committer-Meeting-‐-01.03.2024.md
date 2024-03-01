@@ -4,6 +4,7 @@
 * Daniel
 * Jan
 * Matthias
+* Cristiano
 
 ## Agenda and Minutes
 - Short Updates:
@@ -40,3 +41,18 @@
 ## Decisions and Resolutions
 
 - 
+
+## Examples Discussion
+
+1. Quickly spinning up node-wot things -> JS -> Counter. 
+  1. We lose compile time bug detection but vs code will show a visual error (implies that it should be doable in tsconfig somehow) -> This can be fixed by end-to-end testing
+2. Using node-wot in another project -> JS and TS -> This is basically documentation
+3. Advanced Usage of node-wot -> Also documentation
+  1. Adding bindings and codecs
+  2. Creating a custom servient
+
+Note: Hosting Things for helping with understanding of WoT -> Source code is irrelevant in that case
+
+Some other points:
+- JS examples need beautification
+- JS code can be copy-pasted to TS code so it makes sense to provide examples in JS.
