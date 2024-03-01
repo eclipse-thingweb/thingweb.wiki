@@ -29,6 +29,7 @@
 
 ## Action Items
 
+- Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
 - Archive all repos at old thingweb, create a .github repo, put a profile readme and point to new thingweb
 - Understanding the logo usage guidelines from eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos)
 - Moving relevant tools to td-tools from playground and node-wot
@@ -36,5 +37,4 @@
 
 ## Decisions and Resolutions
 
-- New repo in Eclipse Thingweb called "node-red". Node-red package name will be prefixed by `@eclipse-thingweb`. For the node-wot nodes with the latest contributions from Hideki, it is "node-red-node-wot".
-- Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
+- 
