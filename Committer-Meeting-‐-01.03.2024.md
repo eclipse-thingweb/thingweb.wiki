@@ -16,7 +16,7 @@
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/pull/5 Merged
 - Important PRs or Discussions in Thingweb Components
-  - https://github.com/eclipse-thingweb/node-wot/pull/1215
+  - [node-wot](https://github.com/eclipse-thingweb/node-wot/labels/Discuss%20in%20Committer%20Meeting)
   - (coming from test things discussion) We should review the examples pipeline. 
   - Better Eventing for Browser (longpolling doesn't scale to multiple connections)
     - MQTT over WS
