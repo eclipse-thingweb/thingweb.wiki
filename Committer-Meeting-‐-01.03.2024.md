@@ -9,7 +9,7 @@
 - Short Updates:
    - Next meetings: Goal is to transition to biweekly and have more technical discussions. To be evaluated over time
 - node-wot:
-  - Branch Protection: https://github.com/eclipse-thingweb/.eclipsefdn/issues/16
+  - Branch Protection: https://github.com/eclipse-thingweb/.eclipsefdn/issues/16 -> DONE
 - Node-RED:
   - publication
 - TD Tools: 
