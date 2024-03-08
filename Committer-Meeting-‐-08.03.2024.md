@@ -3,7 +3,8 @@
 * Ege
 * Daniel
 * Jan
-* 
+* Cris
+* Pedram
 
 ## Agenda and Minutes
 - Short Updates:
