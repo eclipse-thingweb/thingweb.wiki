@@ -13,6 +13,11 @@
   - Publication done
 - Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
   - Not clear how to use the account
+- Playground Integration: 
+  - Binary usage: So that a non-JS person uses it like a Linux command-line script. Not necessarily as a package manager binary but first installing node and then using it from the binary path.
+  - Default behavior of CLI: It should not validate its own examples directory.
+- Directory Move:
+  - With changes in VAIMEE, we can fork the Zion but we will decide later on.
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
 - Examples: See discussion
