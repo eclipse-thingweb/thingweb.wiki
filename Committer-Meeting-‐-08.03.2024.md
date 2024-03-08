@@ -35,10 +35,10 @@
 ## Action Items
 
 - Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
-- Archive all repos at old thingweb, create a .github repo, put a profile readme and point to new thingweb
+- DONE: Archive all repos at old thingweb, create a .github repo, put a profile readme and point to new thingweb
 - Understanding the logo usage guidelines from eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos)
 - Moving relevant tools to td-tools from playground and node-wot
-- Ask for a blank slate for the server from Eclipse in next year. Should work before HMI
+- Ask for a blank slate for the server from Eclipse before HMI.
 
 ## Decisions and Resolutions
 
