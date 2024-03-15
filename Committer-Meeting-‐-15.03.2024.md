@@ -1,9 +1,11 @@
 ## Attendees
 
 * Ege
-* 
+* Jan
+* Lorenzo
 
 ## Agenda and Minutes
+
 - Short Updates:
    - TDD from Siemens is past the publication process in Siemens.
 - Node-RED:
@@ -11,8 +13,12 @@
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
+- Old Thingweb is archived: see https://github.com/thingweb
+- Google Analytics: 
+  - https://github.com/eclipse-thingweb/website/pull/73
+  - Created property and shared with committers with view access and gave Cristiano admin access
+  - Probably going to be tested today.
 - Examples: See discussion
-- Google Analytics: Probably going to be tested today.
 - Important PRs or Discussions in Thingweb Components
   - [node-wot](https://github.com/eclipse-thingweb/node-wot/labels/Discuss%20in%20Committer%20Meeting)
   - (coming from test things discussion) We should review the examples pipeline. 
