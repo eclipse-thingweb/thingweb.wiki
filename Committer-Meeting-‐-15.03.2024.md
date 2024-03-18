@@ -3,6 +3,7 @@
 * Ege
 * Jan
 * Lorenzo
+* Daniel
 
 ## Agenda and Minutes
 
