@@ -1,6 +1,6 @@
 - Orgs in pub.dev, npm, nuget, pypi
   - cargo: when someone publishes a package, they can add `github:org:team` (e.g. `github:rust-lang:owners`) to that crate. No need to hunt thingweb, just agreeing on the naming scheme at that point would be needed.
-  - pypi: request sent.
+  - pypi: request sent. Issue created: https://github.com/pypi/support/issues/3787
   - nuget: https://www.nuget.org/profiles/thingweb
 - test-things
   - Traefik proxy
