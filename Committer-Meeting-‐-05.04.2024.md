@@ -7,7 +7,11 @@
 
 - Short Updates:
    - TDD component is available: https://github.com/eclipse-thingweb/domus-tdd-api
-   - Some cleanup work, release prep, hosting at Thingweb server
+       - Some cleanup work, release prep, and hosting at Thingweb server
+   - EclipseCon is rebranded but the website available: https://www.opencode-x.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/summary
+- Big Milestones:
+  - (Ege) WoT F2F Plugfest: Interop testing of all components and documenting
+  - EclipseCon: Any ideas?
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
