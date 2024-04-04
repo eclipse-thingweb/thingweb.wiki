@@ -10,7 +10,7 @@
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
-- Discussion labels in all components
+- Discussion labels in all components and automation of it. Ege to show GitHub project idea but not satisfied yet :/
 - Cannot create labels at https://github.com/eclipse-thingweb/.eclipsefdn/labels
 - Google Analytics: 
   - https://github.com/eclipse-thingweb/website/pull/73
@@ -18,14 +18,8 @@
   - Started reading through but first "solutions" are to use a product. Looking into with Sergio as well.
 - Examples: See discussion
 - Important PRs or Discussions in Thingweb Components
-
   - [node-wot](https://github.com/eclipse-thingweb/node-wot/labels/Discuss%20in%20Committer%20Meeting)
-
-
-- Directory Move:
-  - With changes in VAIMEE, we can fork the Zion but we will decide later on.
-- Google Account issue: https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/3995
-  - Not clear how to use the account
+- Google Account issue: Clarified but awaiting google analytics
 
 ## Action Items
 
