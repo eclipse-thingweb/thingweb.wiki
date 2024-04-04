@@ -11,7 +11,7 @@
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
-- Discussion labels in all components and automation of it. Ege to show GitHub project idea but not satisfied yet :/
+- Discussion labels in all components and automation of it. Ege to show [GitHub project idea](https://github.com/orgs/eclipse-thingweb/projects/1) but not satisfied yet :/
 - Cannot create labels at https://github.com/eclipse-thingweb/.eclipsefdn/labels
 - Google Analytics: 
   - https://github.com/eclipse-thingweb/website/pull/73
