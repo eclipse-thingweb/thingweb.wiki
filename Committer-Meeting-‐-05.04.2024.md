@@ -6,7 +6,8 @@
 ## Agenda and Minutes
 
 - Short Updates:
-   - TDD component is available
+   - TDD component is available: https://github.com/eclipse-thingweb/domus-tdd-api
+   - Some cleanup work, release prep, hosting at Thingweb server
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
