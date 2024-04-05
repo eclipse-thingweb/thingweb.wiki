@@ -1,29 +1,33 @@
 ## Attendees
 
 * Ege
-
+* Daniel
+* Jan
+* Cristiano
 
 ## Agenda and Minutes
 
 - Short Updates:
    - TDD component is available: https://github.com/eclipse-thingweb/domus-tdd-api
-       - Some cleanup work, release prep, and hosting at Thingweb server
+       - Some cleanup work, release prep, and hosting at Thingweb server. TDs will be deleted periodically to make sure it is used only for testing purposes (disclaimer needed).
    - EclipseCon is rebranded but the website available: https://www.opencode-x.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/summary
 - Big Milestones:
-  - (Ege) WoT F2F Plugfest: Interop testing of all components and documenting
-  - EclipseCon: Any ideas?
+  - (Ege) WoT F2F Plugfest in June: Interop testing of all Thingweb components and documenting the results. 
+      - A mashup scenario with multiple components. E.g. node-wot exposes a TD of a physical Thing, registers to TDD, dart_wot consumes it and does something with it. This can become a presentable showcase in the open day
+      - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon
+  - Open Code Experience (EclipseCon): Any ideas? Future plans and roadmap. Results of F2F. Showing usage of Thingweb: SICK AG, MagentaZuhause with Matter and node-wot as consumer. 
+- Discussion labels in all components and automation of it. Ege to show [GitHub project idea](https://github.com/orgs/eclipse-thingweb/projects/1) but not satisfied yet :/
+- Cannot create labels at https://github.com/eclipse-thingweb/.eclipsefdn/labels -> Same for others, probably less rights
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
-- Discussion labels in all components and automation of it. Ege to show [GitHub project idea](https://github.com/orgs/eclipse-thingweb/projects/1) but not satisfied yet :/
-- Cannot create labels at https://github.com/eclipse-thingweb/.eclipsefdn/labels
 - Google Analytics: 
   - https://github.com/eclipse-thingweb/website/pull/73
   - Created property and shared with committers with view access and gave Cristiano admin access
   - Started reading through but first "solutions" are to use a product. Looking into with Sergio as well.
 - Examples: See discussion
 - Important PRs or Discussions in Thingweb Components
-  - [node-wot](https://github.com/eclipse-thingweb/node-wot/labels/Discuss%20in%20Committer%20Meeting)
+  - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 - Google Account issue: Clarified but awaiting google analytics
 
 ## Action Items
