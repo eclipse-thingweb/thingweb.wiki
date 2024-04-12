@@ -2,38 +2,33 @@
 
 * Ege
 * Daniel
-* Jan
 * Cristiano
-* Lorenzo
+* Matthias
+* Jan
 
 ## Agenda and Minutes
 
 - Short Updates:
-   - TDD component is available: https://github.com/eclipse-thingweb/domus-tdd-api
-       - Some cleanup work, release prep, and hosting at Thingweb server. TDs will be deleted periodically to make sure it is used only for testing purposes (disclaimer needed).
-   - EclipseCon is rebranded but the website available: https://www.opencode-x.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/summary
+  - AAS AID Tooling Released on npm: https://www.npmjs.com/package/@thingweb/aas-aid
 - Big Milestones:
   - (Ege) WoT F2F Plugfest in June: Interop testing of all Thingweb components and documenting the results. 
       - A mashup scenario with multiple components. E.g. node-wot exposes a TD of a physical Thing, registers to TDD, dart_wot consumes it and does something with it. This can become a presentable showcase in the open day
       - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon
-  - Open Code Experience (EclipseCon): Any ideas? Future plans and roadmap. Results of F2F. Showing usage of Thingweb: SICK AG, MagentaZuhause with Matter and node-wot as consumer. 
-- Should we update to ES7 target? 
-- Discussion labels in all components and automation of it. Ege to show [GitHub project idea](https://github.com/orgs/eclipse-thingweb/projects/1) but not satisfied yet :/
-- Cannot create labels at https://github.com/eclipse-thingweb/.eclipsefdn/labels -> Same for others, probably less rights
+  - Open Code Experience (previously known as EclipseCon): Any ideas? Future plans and roadmap. Results of F2F. Showing usage of Thingweb: SICK AG, MagentaZuhause with Matter and node-wot as consumer.
+- Google Account issue: Google Analytics consent management is being implemented
+- Important PRs or Discussions in Thingweb Components
+  - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
+  - Should we update to ES7 target?
+    - We will try Node.js ES2021 and if it doesn't work, we can go for older versions.
+    - We will bump minor version, i.e. going to 0.9.0
 - TD Tools: 
   - https://github.com/eclipse-thingweb/td-tools/issues/6
   - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
-- Google Analytics: 
-  - https://github.com/eclipse-thingweb/website/pull/73
-  - Created property and shared with committers with view access and gave Cristiano admin access
-  - Started reading through but first "solutions" are to use a product. Looking into with Sergio as well.
 - Examples: See discussion
-- Important PRs or Discussions in Thingweb Components
-  - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
-- Google Account issue: Clarified but awaiting google analytics
 
 ## Action Items
 
+- Create dockerhub account for Thingweb
 - Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
 - Understanding the logo usage guidelines from eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos). We need guidelines in general
   - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
