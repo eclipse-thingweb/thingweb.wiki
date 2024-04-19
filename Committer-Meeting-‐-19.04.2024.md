@@ -17,9 +17,7 @@
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 
 - TD Tools: 
-  - https://github.com/eclipse-thingweb/td-tools/issues/6
-  - AID Tooling Move: https://github.com/eclipse-thingweb/td-tools/pull/7
-- Examples: See discussion
+  - CI Pipeline
 
 ## Action Items
 
