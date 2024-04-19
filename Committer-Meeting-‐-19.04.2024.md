@@ -14,6 +14,7 @@
       - A mashup scenario with multiple components. E.g. node-wot exposes a TD of a physical Thing, registers to TDD, dart_wot consumes it and does something with it. This can become a presentable showcase in the open day
       - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon
   - Open Code Experience (previously known as EclipseCon): Any ideas? Future plans and roadmap. Results of F2F. Showing usage of Thingweb: SICK AG, MagentaZuhause with Matter and node-wot as consumer.
+    - Submission link: https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:a02bf80e-a155-43e6-bb46-0f3b94b69c42
 - Important PRs or Discussions in Thingweb Components
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 
