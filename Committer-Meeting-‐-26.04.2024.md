@@ -12,7 +12,7 @@
   - WoT F2F Plugfest postponed but still an online F2F
   - Google Analytics
 - PyPi account
-- Node-red PR.
+- Node-red PR: https://github.com/eclipse-thingweb/node-red/pull/16
 - Big Milestones:
   - Online WoT F2F in June: 
   - WoT F2F Plugfest in November: Interop testing of all Thingweb components and documenting the results. 
