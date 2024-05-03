@@ -1,7 +1,7 @@
 ## Attendees
 
 * Cris
-* Daniel
+* Jan
 * Lorenzo
 
 
