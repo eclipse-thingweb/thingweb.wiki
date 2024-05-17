@@ -8,7 +8,7 @@
 ## Agenda and Minutes
 
 - Short Updates:
-  - Google Analytics for playground
+  - Google Analytics
 - Big Milestones:
   - Online WoT F2F in June: 
   - WoT F2F Plugfest in November: Interop testing of all Thingweb components and documenting the results. 
