@@ -4,6 +4,8 @@
 * Daniel
 * Sergio
 * Jan
+* Cris
+* Lorenzo
 
 ## Agenda and Minutes
 
