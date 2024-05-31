@@ -19,7 +19,9 @@
 - Thingweb Website
 - Important PRs or Discussions in Thingweb Components
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
-
+- Dart_wot:
+  * Release process (and how to generalize it)
+  * Discovery
 - TD Tools: 
   - CI Pipeline
 
