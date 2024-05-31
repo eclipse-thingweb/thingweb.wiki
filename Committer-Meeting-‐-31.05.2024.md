@@ -23,6 +23,8 @@
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 - Dart_wot:
   * Release process (and how to generalize it)
+    * In dart_wot, a process inspired by [release-plz](https://release-plz.ieni.dev/) was added
+    * For node-wot, maybe we can adapt Google's [release-please](https://github.com/googleapis/release-please/blob/main/docs/manifest-releaser.md)
   * Discovery
 - TD Tools: 
   - CI Pipeline
