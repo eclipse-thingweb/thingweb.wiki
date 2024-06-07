@@ -12,16 +12,15 @@
   - WoT F2F Plugfest in November: Interop testing of all Thingweb components and documenting the results. 
       - A mashup scenario with multiple components. E.g. node-wot exposes a TD of a physical Thing, registers to TDD, dart_wot consumes it and does something with it. This can become a presentable showcase in the open day
       - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon
-- Thingweb Website
-- Important PRs or Discussions in Thingweb Components
-  - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
+- TD Tools: 
+  - CI Pipeline
 - Dart_wot:
   * Release process (and how to generalize it)
     * In dart_wot, a process inspired by [release-plz](https://release-plz.ieni.dev/) was added
     * For node-wot, maybe we can adapt Google's [release-please](https://github.com/googleapis/release-please/blob/main/docs/manifest-releaser.md)
   * Discovery
-- TD Tools: 
-  - CI Pipeline
+- Important PRs or Discussions in Thingweb Components
+  - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 
 ## Action Items
 
