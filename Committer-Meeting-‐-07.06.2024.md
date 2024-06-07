@@ -7,12 +7,6 @@
 
 ## Agenda and Minutes
 
-- Short Updates:
-  - We submitted our talk to Open Code Experience (previously known as EclipseCon) 🥳. 
-    * Speakers: Ege, Cris
-    * Content: overview of restructuring of the thingweb project and the new use cases
-    * Tickets: Only one free access for the main speaker
-  - Progess on the browser problem with node-wot.
 - Big Milestones:
   - Online WoT F2F in June: 
   - WoT F2F Plugfest in November: Interop testing of all Thingweb components and documenting the results. 
