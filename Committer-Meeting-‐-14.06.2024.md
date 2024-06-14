@@ -28,6 +28,7 @@
 - Moving thing-model-helpers to td-tools
 - Trying to remove https://github.com/eclipse-thingweb/node-wot/blob/master/packages/td-tools/src/thing-description.ts and https://github.com/eclipse-thingweb/node-wot/blob/master/packages/td-tools/src/resolver-interface.ts
 - node-wot: We will try Node.js ES2021 and if it doesn't work, we can go for older versions. We will bump minor version, i.e. going to 0.9.0
+  - https://github.com/eclipse-thingweb/node-wot/issues/1267
 - Move anything but counter example to test-things and integrate to the docker compose. node-wot should have one-shot examples of how to use it for the ones who clone the repo.
 - Understanding the logo usage guidelines from Eclipse (see https://github.com/eclipse-thingweb/thingweb/tree/main/brand/logos). We need guidelines in general
   - TODO is listed at https://github.com/eclipse-thingweb/thingweb/issues/5
