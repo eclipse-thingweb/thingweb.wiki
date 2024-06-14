@@ -8,7 +8,7 @@
 
 - OCX Submitted
 - Big Milestones:
-  - WoT F2F Plugfest in November: Interop testing of all Thingweb components and documenting the results. 
+  - [WoT F2F Plugfest in November](https://www.w3.org/WoT/IG/wiki/Wiki_for_WoT_Week_2024_planning): Interop testing of all Thingweb components and documenting the results. 
       - A mashup scenario with multiple components. E.g. node-wot exposes a TD of a physical Thing, registers to TDD, dart_wot consumes it and does something with it. This can become a presentable showcase in the open day
       - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon
 - TD Tools: 
