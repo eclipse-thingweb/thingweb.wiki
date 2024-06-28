@@ -19,10 +19,7 @@
         - We should discuss whether this can be a generic way to do interop tests in WoT. We can involve other open source projects (e.g. Ditto to avoid https://github.com/eclipse-ditto/ditto/issues/1959)
 - TD Tools: 
   - Multiple PRs from Hasan to move stuff
-- Dart_wot:
-  * Release process (and how to generalize it)
-    * In dart_wot, a process inspired by [release-plz](https://release-plz.ieni.dev/) was added
-    * For node-wot, maybe we can adapt Google's [release-please](https://github.com/googleapis/release-please/blob/main/docs/manifest-releaser.md)
+- node-wot: Testing the automated release pipeline from dart_wot
 - Important PRs or Discussions in Thingweb Components
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 
