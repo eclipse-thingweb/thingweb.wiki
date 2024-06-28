@@ -1,6 +1,10 @@
 ## Attendees
 
 * Ege
+* Daniel
+* Cris
+* Lorenzo
+* Jan
 
 ## Agenda and Minutes
 
