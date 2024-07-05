@@ -1,7 +1,7 @@
 ## Attendees
 
 * Ege
-* Daniel
+* 
 
 ## Agenda and Minutes
 
