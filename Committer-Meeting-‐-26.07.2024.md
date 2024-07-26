@@ -43,15 +43,26 @@
 
 ## Examples Discussion
 
-1. Quickly spinning up node-wot things -> JS -> Counter. 
-  1. We lose compile time bug detection but vs code will show a visual error (implies that it should be doable in tsconfig somehow) -> This can be fixed by end-to-end testing
-2. Using node-wot in another project -> JS and TS -> This is basically documentation
-3. Advanced Usage of node-wot -> Also documentation
-  1. Adding bindings and codecs
-  2. Creating a custom servient
+- Which language are they written in?
+  - JS Doc based JS for the counter example
+  - TS for integration tests
+- Where is their source code?
+  - Move test-thing, coffee machine to test-things
+  - Counter example stays in node-wot as the first code to run
+- How are they tested? Compile and behaviorally work?
+  - Each binding should have things like [this](https://github.com/eclipse-thingweb/node-wot/blob/master/packages/examples/src/bindings/http/example-server.ts) to have integration tests. Basically, testing core plus that binding.
+  - These are not hosted anywhere. Not "marketed" to the public. Purely used by node-wot committers.
+- How are they hosted?
+  - Everything hosted same way via docker swarm in the Eclipse server
 
-Note: Hosting Things for helping with understanding of WoT -> Source code is irrelevant in that case
+Order to do:
 
-Some other points:
-- JS examples need beautification
-- JS code can be copy-pasted to TS code so it makes sense to provide examples in JS.
+1. Move test-thing, coffee machine to test-things
+2. Make sure docker-compose/swarm works -> Update all links pointing to the "services"
+3. JS example counter in node-wot with beautification and explanations
+3. Remove all duplicate and redundant examples from node-wot
+4. Start integration tests in node-wot: move https://github.com/eclipse-thingweb/node-wot/tree/master/packages/examples/src/bindings and start end-to-end tests
+5. Incorporate "some" examples' code into the documentation website by injecting their code to write twice
+  1. Using node-wot in other projects as dependency
+  2. Adding bindings and codecs
+  3. Creating a custom servient
