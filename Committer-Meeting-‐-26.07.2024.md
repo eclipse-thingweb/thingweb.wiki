@@ -63,6 +63,6 @@ Order to do:
 3. Remove all duplicate and redundant examples from node-wot
 4. Start integration tests in node-wot: move https://github.com/eclipse-thingweb/node-wot/tree/master/packages/examples/src/bindings and start end-to-end tests
 5. Incorporate "some" examples' code into the documentation website by injecting their code to write twice
-  1. Using node-wot in other projects as dependency
-  2. Adding bindings and codecs
-  3. Creating a custom servient
+    1. Using node-wot in other projects as dependency
+    2. Adding bindings and codecs
+    3. Creating a custom servient
