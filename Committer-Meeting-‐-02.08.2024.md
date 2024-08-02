@@ -17,6 +17,7 @@
 - Test Things:
   - reorg of node-wot Things: https://github.com/eclipse-thingweb/test-things/issues/3#issuecomment-2252711719
   - Small demo with additional services
+- Redesign Discussion: https://docs.google.com/presentation/d/1xTqbdlIfiltY3AD4gk0YPh0vfIse_N-LPy11Odqe-Xc/edit?usp=sharing
 - Big Milestones:
   - [WoT F2F Plugfest in November](https://www.w3.org/WoT/IG/wiki/Wiki_for_WoT_Week_2024_planning): Interop testing of all Thingweb components and documenting the results.
       - How go with implementing new TD features? Release organization: Should we have a beta channel or keep adding stuff until there is something not backwards compatible?
