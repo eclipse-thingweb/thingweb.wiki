@@ -5,6 +5,7 @@
 * Cristiano
 * Jan
 * Sergio
+* Lorenzo
 
 ## Agenda and Minutes
 
