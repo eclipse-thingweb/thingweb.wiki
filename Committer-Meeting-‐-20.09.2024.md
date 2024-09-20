@@ -1,7 +1,10 @@
 ## Attendees
 
 * Ege
-* 
+* Daniel
+* Cristiano
+* Jan
+* Sergio
 
 ## Agenda and Minutes
 
