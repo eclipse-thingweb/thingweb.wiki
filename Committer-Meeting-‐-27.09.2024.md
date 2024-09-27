@@ -32,6 +32,7 @@
   - Issues with Docker. Let's ask for a new one?
     - Get a snapshot in case we forgot something in the new one
     - Ege will ask for a new one (Ubuntu Server)
+  - Go for a portainer based installation via multiple stacks etc.
 - WAM and TD-Code (VS Code Extension)
   - Moving to Thingweb. TD Code can be another frontend, like Playground.
 - Big Milestones:
