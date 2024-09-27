@@ -5,14 +5,24 @@
 * Sergio
 * Hasan
 * Cris
+* Lorenzo
 
 ## Agenda and Minutes
 
 - Adopters: We start with Siemens, create the category and then ask companies. 
-  - An [issue](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/issues/225) and corresponding [PR](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/merge_requests/283) is live
+  - An [issue](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/issues/225) and corresponding [PR](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/merge_requests/283) is merged but there is a typo. Waiting for deployment
   - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft.
     - Asked SICK AG and it is being checked
+    - Lorenzo will do for UniBo
+    - Cris will do Archeion
+    - Cris will ask Vaimee
+    - Ege will ask Microsoft
+    - Lorenzo asked Uni Pisa. No answer yet.
+    - Cris and Ege ask Michael Freund from Fraunhofer.
+    - Ege will ask TU Munich
+    - Ege will ask Vignesh for CALA or LMU (not xor)
   - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
+    - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - Website Redesign:
   - Figma: https://www.figma.com/design/34hWJ41EcLFFhT0aItnvuM/Thing-Web-New-Design?node-id=63-1063&node-type=canvas
   - Google Slides: https://docs.google.com/presentation/d/1xTqbdlIfiltY3AD4gk0YPh0vfIse_N-LPy11Odqe-Xc/edit?usp=sharing
@@ -20,6 +30,10 @@
 - Test Things:
   - Live Demo.
   - Issues with Docker. Let's ask for a new one?
+    - Get a snapshot in case we forgot something in the new one
+    - Ege will ask for a new one (Ubuntu Server)
+- WAM and TD-Code (VS Code Extension)
+  - Moving to Thingweb. TD Code can be another frontend, like Playground.
 - Big Milestones:
   - [WoT F2F Plugfest in November](https://www.w3.org/WoT/IG/wiki/Wiki_for_WoT_Week_2024_planning): Interop testing of all Thingweb components and documenting the results.
       - How go with implementing new TD features? Release organization: Should we have a beta channel or keep adding stuff until there is something not backwards compatible?
