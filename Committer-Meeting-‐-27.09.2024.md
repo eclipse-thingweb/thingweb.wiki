@@ -63,7 +63,7 @@
 
 ## Examples Reorg Order
 
-1. Move test-thing, coffee machine to test-things
+1. DONE Move test-thing, coffee machine to test-things
 2. Make sure docker-compose/swarm works -> Update all links pointing to the "services"
 3. JS example counter in node-wot with beautification and explanations
 3. Remove all duplicate and redundant examples from node-wot
