@@ -11,7 +11,7 @@
 
 - Adopters: We start with Siemens, create the category and then ask companies. 
   - An [issue](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/issues/225) and corresponding [PR](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/merge_requests/283) is merged but there is a typo. Waiting for deployment
-  - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft.
+  - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
     - Asked SICK AG and it is being checked
     - Lorenzo will do for UniBo
     - Cris will do Archeion
@@ -21,6 +21,7 @@
     - Cris and Ege ask Michael Freund from Fraunhofer.
     - Ege will ask TU Munich
     - Ege will ask Vignesh for CALA or LMU (not xor)
+    - Ege will ask Farshid from Canonical\
   - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
     - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - Website Redesign:
