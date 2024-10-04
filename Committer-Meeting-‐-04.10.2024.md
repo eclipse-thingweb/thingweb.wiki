@@ -11,23 +11,27 @@
 - Adopters: We start with Siemens, create the category and then ask companies. 
   - An [issue](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/issues/225) and corresponding [PR](https://gitlab.eclipse.org/eclipsefdn/it/api/eclipsefdn-project-adopters/-/merge_requests/283) is merged but there is a typo. Waiting for deployment
   - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
-    - Ege will ask SICK AG -> Asked. Under discussion internally.
-    - Lorenzo will do for UniBo
-    - Cris will do Archeion
+    - Ege asked SICK AG -> Asked. Under discussion internally.
+    - Lorenzo started UniBo -> OK in general but double-checking
     - Cris will ask Vaimee
-    - Ege will ask Microsoft -> Asked. Under discussion internally.
     - Ege will ask OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
     - Cris and Ege ask Michael Freund from Fraunhofer. -> Asked. Under discussion internally.
     - Ege will ask TU Munich -> Asked.
     - Ege will ask Vignesh for CALA or LMU (not xor) -> Asked. He will do that.
     - Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
+    - Cris DID Archeion
+    - Erich DID Microsoft
+    - Jan is asking University Emden-Leer and CampusOS
   - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
     - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - Website Redesign:
   - Figma: https://www.figma.com/design/34hWJ41EcLFFhT0aItnvuM/Thing-Web-New-Design?node-id=63-1063&node-type=canvas
   - Google Slides: https://docs.google.com/presentation/d/1xTqbdlIfiltY3AD4gk0YPh0vfIse_N-LPy11Odqe-Xc/edit?usp=sharing
   - Draft Netlify Page: https://thingweb.netlify.app/
+  - Where to give feedback:
+  - WoT Spec -> Web of Things specifications
+  - Hands-On -> Docs page
 - Test Things:
   - Stack-based Infraa
 - Big Milestones:
