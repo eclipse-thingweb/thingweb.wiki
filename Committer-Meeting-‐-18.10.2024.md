@@ -1,11 +1,15 @@
 ## Attendees
 
 * Ege
-* 
+* Cris
+* Jan
+* Sergio
+* Lorenzo
+* Daniel
 
 ## Agenda and Minutes
 
-- OCX Updates: Short Slides for Tuesday done. Thursday slides are 50% done. Demo video preparation is underway
+- OCX Updates: Short Slides for Tuesday done. Thursday slides are 50% done. Demo video preparation is underway. 
 - Adopters: 
   - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
     - Cris DID Archeion
@@ -13,7 +17,7 @@
     - Michael Freund did FAU Chair
     - Fady DID TU Munich
     - Ege asked SICK AG -> Asked. Under discussion internally.
-    - Lorenzo started UniBo -> OK in general but double-checking
+    - Lorenzo started UniBo -> The process is underway.
     - Cris will ask Vaimee
     - Ege will ask OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
@@ -21,7 +25,7 @@
     - Ege will ask Vignesh for CALA or LMU (not xor) -> Asked. He will do that.
     - Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
     - Jan is asking University Emden-Leer -> First idea is ok, needs confirmation.
-    - Jan is asking CampusOS subproject Maverick
+    - Jan is asking CampusOS subproject Maverick -> Project leads are ok.
   - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
     - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - Website Redesign:
