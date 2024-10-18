@@ -1,13 +1,11 @@
 ## Attendees
 
 * Ege
-* Cris
-* Sergio
-* Jan
+* 
 
 ## Agenda and Minutes
 
-- OCX Updates: 
+- OCX Updates: Short Slides for Tuesday done. Thursday slides are 50% done. Demo video preparation is underway
 - Adopters: 
   - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
     - Cris DID Archeion
