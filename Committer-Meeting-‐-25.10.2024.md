@@ -1,7 +1,8 @@
 ## Attendees
 
 * Ege
-
+* Cris
+* Jan
 
 ## Agenda and Minutes
 
