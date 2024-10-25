@@ -26,6 +26,9 @@
   - VS Code Marketplace
   - Algolia
   - NuGet
+  - pub.dev
+  - Google Analytics (already done)
+  - Google Search Console (already done)
 - Website:
   - Ben Francis Feedback
   - Philipp Blum Adopters Feedback
