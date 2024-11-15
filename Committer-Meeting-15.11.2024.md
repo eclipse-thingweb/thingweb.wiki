@@ -8,23 +8,24 @@
 
 ## Agenda and Minutes
 
-
+- VServer Policy: Clarified and email sent to Webmaster with developer mailing list in cc.
 - Website:
-  - Ben Francis Feedback
-  - Philipp Blum Adopters Feedback
-  - To Dos: CD, Algolia, Documentation
+  - Documentation
+  - WoT vs Thingweb
 - Adopters: 
   - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
-    - Jan DID CampusOS subproject Maverick
+   
     - Ege asked SICK AG -> Asked. Under discussion internally.
     - Lorenzo started UniBo -> The process is underway.
-    - Cris will ask Vaimee
+    - Cris did Vaimee -> They will do an issue
     - Ege will ask OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
     - Cris and Ege asked Michael Freund from Fraunhofer. -> Ege needs to some stuff
-    - Ege asked Vignesh for CALA or LMU (not xor) -> He got denied by LMU legal people...
-    - Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
+
+    
     - Jan is asking University Emden-Leer -> First idea is ok, needs confirmation.
+    - Jan DID CampusOS subproject Maverick
+- Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
   - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
     - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - node-wot: 
