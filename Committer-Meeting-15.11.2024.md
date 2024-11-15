@@ -2,33 +2,13 @@
 
 * Ege
 * Cris
-* Jan
+* Lorenzo
 * Sergio
+* Daniel
 
 ## Agenda and Minutes
 
-- OCX Report:
-  - Good attendance: 300-400 people reported. Talks had 10-15 people in the main track. Might be different for Java, Automotive.
-  - Fun event: Some games and prizes, nice food, cool people.
-  - Other WoT projects: Eclipse Sensinact -> Smart Cities relevance. https://gitlab.eclipse.org/eclipse-research-labs/nephele-project/opencall-1/vofactory/sensinact-environment is soon coming to https://eclipse-sensinact.readthedocs.io/en/latest/. They treat WoT as a southbound and northbound connector. Ege to paste pics in the chat.
-  - EU Cyber Resiliency Act. Auditing of node-wot, "death" of github.com/siemens
-  - Open Regulatory Compliance WG, T SSP interest etc.
-  - Software Defined Vehicle
-  - Financial Situation of Eclipse. ThreadX implications. Types of OSS foundations.
-  - Apache PLC4X. 
-  - Security becoming more important
-  - Next year Brussels
-- Account Management: We should notify Eclipse about the accounts we have.
-  - npm
-  - Dockerhub
-  - Netlify
-  - python
-  - VS Code Marketplace
-  - Algolia
-  - NuGet
-  - pub.dev
-  - Google Analytics (already done)
-  - Google Search Console (already done)
+
 - Website:
   - Ben Francis Feedback
   - Philipp Blum Adopters Feedback
@@ -41,7 +21,7 @@
     - Cris will ask Vaimee
     - Ege will ask OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
-    - Cris and Ege asked Michael Freund from Fraunhofer. -> Under discussion internally.
+    - Cris and Ege asked Michael Freund from Fraunhofer. -> Ege needs to some stuff
     - Ege asked Vignesh for CALA or LMU (not xor) -> He got denied by LMU legal people...
     - Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
     - Jan is asking University Emden-Leer -> First idea is ok, needs confirmation.
