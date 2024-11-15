@@ -1,6 +1,7 @@
 - [Home](https://github.com/eclipse-thingweb/thingweb/wiki)
 - [Organizational Documentation](https://github.com/eclipse-thingweb/thingweb/wiki/Organizational-Documentation)
 - [Meetings](https://github.com/eclipse-thingweb/thingweb/wiki/Meetings)
+  - [Committer Meeting 15.11.2024](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-15.11.2024)
   - [Committer Meeting 25.10.2024](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-25.10.2024)
   - [Committer Meeting 18.10.2024](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-18.10.2024)
   - [Committer Meeting 11.10.2024](https://github.com/eclipse-thingweb/thingweb/wiki/Committer-Meeting-%E2%80%90-11.10.2024)
