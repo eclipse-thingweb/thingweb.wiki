@@ -11,34 +11,18 @@
 - Next meetings:
   - 27.12.2024 and 03.01.2025 cancelled
 - Website:
-  - Documentation 
-    - ToC
-      - Thingweb Introduction and pointing to tools
-      - Quick WoT Introduction
-      - node-wot
-        - Quick Start
-          - Installing
-          - Counter Example: Getting it to work (CLI commands and seeing something running), how to extend it
-          - Going forward: Understand the architecture, how to contribute
-        - Architecture
-          - Basics for the Users: What node-wot has in the core, what are bindings -> Direct to the Bindings Section.
-          - Technical Architecture: Reuse from presentations. Architectural documentation for developer introduction
-        - Bindings Documentation
-          - Examples in each binding readme -> Integrating readme automatically
+  - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
     - JSDoc comments to generate the documentation -> Also, improves the documentation within code.
   - WoT vs Thingweb
 - Adopters: 
-  - What we know of: Siemens, University of Bologna, University of Pisa, SICK AG, Fraunhofer ISA, TU Munich, Archeion, Vaimee, CampusOS, University Emden-Leer, LMU (CALA), Microsoft, Canonical.
-    - Jan is asking University Emden-Leer -> First idea is ok, needs confirmation.
+  - What we know of:
     - Ege asked SICK AG -> Asked. Under discussion internally.
     - Lorenzo started UniBo -> The process is underway.
     - Ege asked OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
-    - Cris and Ege asked Michael Freund from Fraunhofer. -> Ege needs to some stuff
+    - Cris and Ege asked Michael Freund from Fraunhofer. -> Ege needs to do some stuff
     - Cris did Vaimee -> They will do an issue
-    - Ege will ask Farshid from Canonical -> Not possible due to lack of adoption
-    - Ege asked Vignesh for CALA or LMU (not xor) -> He got denied by LMU legal people...
-  - Add such a pointer to our website and each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
+  - Add such a pointer to each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
     - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - node-wot: 
   - Testing the automated release pipeline from dart_wot
