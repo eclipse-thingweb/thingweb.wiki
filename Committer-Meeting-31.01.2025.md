@@ -28,17 +28,6 @@
   - Counter Example: Duplicate the code in test-things and host as others.
 - Important PRs or Discussions in Thingweb Components
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
-- Big Milestones:
-  - [WoT F2F Plugfest in November](https://www.w3.org/WoT/IG/wiki/Wiki_for_WoT_Week_2024_planning): Interop testing of all Thingweb components and documenting the results.
-      - How go with implementing new TD features? Release organization: Should we have a beta channel or keep adding stuff until there is something not backwards compatible?
-        - Go for 1.0 release for the plugfest where 1.0 (and main branch) has new features of TD. 0.8.x or maybe 0.9 versions stay with old td features. They can still get updates in their gh branch and new npm releases.
-      - What to do for Thingweb?
-        - OCX mashup scenario with multiple components. Siemens Sentron PAC <-> node-wot modbus client <-> node-wot mqtt <-> MQTT Broker <-> dart_wot based smartphone app
-        - Test plan for interop with bindings and operations. Sort of like a benchmark to be improved upon.
-        - We should discuss whether this can be a generic way to do interop tests in WoT. We can involve other open source projects (e.g. Ditto to avoid https://github.com/eclipse-ditto/ditto/issues/1959)
-        - Fixing the known bugs: Browser PR, Modbus Binding Timeout, CLI big warning due to outdated dependencies, MQTT implementation following old binding.
-        - Manageable Actions Feature Test
-
 
 ## Action Items
 
