@@ -3,6 +3,7 @@
 * Ege
 * Jan
 * Cris
+* Sergio
 
 ## Agenda and Minutes
 
