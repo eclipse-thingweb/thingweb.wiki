@@ -7,11 +7,13 @@
 
 ## Agenda and Minutes
 
-- kotlin-wot: https://github.com/RobWin/kotlin-wot
+- Moving kotlin-wot: https://github.com/RobWin/kotlin-wot to Thingweb
+  - Agreed in the commiter's call
 - Website:
   - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
     - JSDoc comments to generate the documentation -> Also, improves the documentation within code.
   - Online Things PR: https://github.com/eclipse-thingweb/website/pull/121
+    - Refactoring
 - Adopters: 
   - What we know of:
     - Ege asked SICK AG -> Asked. Under discussion internally.
