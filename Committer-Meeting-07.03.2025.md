@@ -38,7 +38,8 @@
     - Refactoring
 - Adopters: 
   - What we know of:
-    - Ege asked SICK AG -> Asked. Under discussion internally.
+    - Ege asked SICK AG -> Asked again.
+    - Ege asked LMOS and DT -> Not sure what is the status
     - Lorenzo started UniBo -> The process is underway.
     - Ege asked OPCF -> Asked. Under discussion internally.
     - Lorenzo asked Uni Pisa. No answer yet.
