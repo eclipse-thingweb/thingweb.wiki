@@ -20,6 +20,7 @@
       - Works on the client side only?
       - First drag-drop a TD, see the affordances and their values (generated UI), choose some to add to your homepage
       - Target Students -> Front End Enthusiast
+    - Build an UI library (preferably Tailwind based) of Thing Description aware components ( components useful to build WoT applications )
     - Home Assistant Integration -> Implies using python, we don't have python in Thingweb.
       - Target Students -> Python Enthusiast
     - Home Assistant TD Generation from REST API -> Not sure how it fits to Thingweb. New td-tools folder?
@@ -31,6 +32,7 @@
       - Target Students -> Polyglots, Interop
     - Adding OpenTelemetry and Observability
       - Target Students -> Cloud Infra
+    - Experiment with Raspberry pico 2 (wifi) and [Kalumajs](https://kalumajs.org/)
 - Website:
   - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
     - JSDoc comments to generate the documentation -> Also, improves the documentation within code.
