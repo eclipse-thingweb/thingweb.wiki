@@ -33,6 +33,7 @@
     - Adding OpenTelemetry and Observability
       - Target Students -> Cloud Infra
     - Experiment with Raspberry pico 2 (wifi) and [Kalumajs](https://kalumajs.org/)
+    - High level application framework (integrated with WAM ?). 
 - Website:
   - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
     - JSDoc comments to generate the documentation -> Also, improves the documentation within code.
