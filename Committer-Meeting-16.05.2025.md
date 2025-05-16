@@ -8,6 +8,8 @@
 
 - GSoC:
   - Kickstart Organization
+  - Attending meetings on Friday -> We can adjust our meeting time
+  - Meeting Community
 - Website:
   - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
     - JSDoc comments to generate the documentation -> Also, improves the documentation within code.
