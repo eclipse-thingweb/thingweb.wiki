@@ -2,6 +2,7 @@
 
 * Ege
 * Daniel
+* Cristiano
 
 ## Agenda and Minutes
 
