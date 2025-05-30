@@ -8,6 +8,9 @@
 
 - GSoC:
   - https://github.com/orgs/eclipse-thingweb/projects/2
+    - Figma-like drawing board for the initial idea
+    - Repository setup with basic linting etc. -> ui-components , visual-components , visualization , display , {codename} , ui-wot , ui-td 
+    - Folder structure with `docs`, `src`, `design` (for the ideas/drawings etc. that is not delivered)
   - https://github.com/orgs/eclipse-thingweb/projects/3
 - Website:
   - Documentation: https://hackmd.io/@egekorkan/thingweb-docs
