@@ -21,12 +21,9 @@
     - Lorenzo asked Uni Pisa. No answer yet.
     - Cris and Ege asked Michael Freund from Fraunhofer. -> Ege needs to do some stuff
     - Cris did Vaimee -> They will do an issue
-  - Add such a pointer to each readme (if you are using Thingweb Component X, please show support by getting into the adopters list). See https://eclipse.dev/ditto/ for the usage of the Eclipse API.
-    - We will add a badge next to the others and link to a section below that explains the process (just a logo and link, need to be part of the org)
 - node-wot: 
   - Solved the wot-scripting-api types issue (1384)
   - Testing the automated release pipeline from dart_wot
-  - Counter Example: Duplicate the code in test-things and host as others.
 - Important PRs or Discussions in Thingweb Components
   - https://github.com/orgs/eclipse-thingweb/projects/1/views/1
 
